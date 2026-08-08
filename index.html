@@ -1,21 +1,215 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <title>LATIMER</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LATIMER GROUP</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            background-color: #0d1117;
+            color: #c9d1d9;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #161b22;
+            padding: 1.5rem 2rem;
+            border-bottom: 1px solid #30363d;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #58a6ff;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        nav a, nav button {
+            color: #f0f6fc;
+            text-decoration: none;
+            margin-left: 1rem;
+            background: none;
+            border: 1px solid #30363d;
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: background-color 0.2s;
+        }
+        nav button:hover, nav a:hover {
+            background-color: #21262d;
+            border-color: #8b949e;
+        }
+        main {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .hero {
+            text-align: center;
+            padding: 3rem 1rem;
+            border-bottom: 1px solid #21262d;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            color: #ffffff;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            color: #8b949e;
+        }
+        .pillars {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            margin: 3rem 0;
+        }
+        .card {
+            background-color: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 1.5rem;
+        }
+        .card h3 {
+            color: #58a6ff;
+            margin-bottom: 0.5rem;
+        }
+        #cvContainer {
+            display: none;
+            margin-top: 3rem;
+            background-color: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 2rem;
+        }
+        #cvContainer.active {
+            display: block;
+        }
+        .contact-box {
+            background-color: #0d1117;
+            border: 1px solid #238636;
+            border-radius: 6px;
+            padding: 1rem;
+            margin-bottom: 2rem;
+        }
+        .contact-box h4 {
+            color: #2ea043;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+        }
+        .contact-box p {
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 0.95rem;
+            color: #e6edf3;
+        }
+        .cv-section {
+            margin-bottom: 1.5rem;
+        }
+        .cv-section h3 {
+            color: #58a6ff;
+            border-bottom: 1px solid #30363d;
+            padding-bottom: 0.3rem;
+            margin-bottom: 0.8rem;
+        }
+        footer {
+            padding: 2rem;
+            text-align: center;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 0.85rem;
+            color: #8892b0;
+            border-top: 1px solid #21262d;
+            margin-top: 4rem;
+        }
+    </style>
 </head>
-<body style="font-family: Arial, sans-serif; text-align: center; margin-top: 15%;">
+<body>
 
-  <h1>LATIMER</h1>
+    <header>
+        <div class="logo">LATIMER GROUP</div>
+        <nav>
+            <a href="#pilares">Pilares</a>
+            <button onclick="toggleCV()">CEO / Liderança</button>
+        </nav>
+    </header>
 
-  <p><strong>Engenharia, Energia e Telecomunicações com responsabilidade profissional.</strong></p>
+    <main>
+        <section class="hero">
+            <h1>LATIMER GROUP</h1>
+            <p>Engenharia, Deep Tech, Educação Executiva e Mídia Estratégica.</p>
+        </section>
 
-  <p>
-    Projeto voltado ao desenvolvimento de conhecimento técnico aplicado à engenharia brasileira.
-  </p>
+        <section id="pilares" class="pillars">
+            <div class="card">
+                <h3>Engenharia</h3>
+                <p>Infraestrutura avançada de telecomunicações, estacas de reação e soluções de energia renovável.</p>
+            </div>
+            <div class="card">
+                <h3>Deep Tech</h3>
+                <p>Desenvolvimento de arquiteturas de IA generativa, automações e sistemas computacionais corporativos.</p>
+            </div>
+            <div class="card">
+                <h3>Educação</h3>
+                <p>Capacitação técnica estruturada e formação corporativa focada no sistema CREA/CONFEA.</p>
+            </div>
+            <div class="card">
+                <h3>Mídia</h3>
+                <p>Plataforma de conteúdo técnico, jornalismo corporativo e documentação histórica Latimer History.</p>
+            </div>
+        </section>
 
-  <p>Minas Gerais – Brasil</p>
+        <section id="cvContainer">
+            <div id="ceo">
+                <div class="contact-box">
+                    <h4>Prontidão Operacional & Contato Executivo</h4>
+                    <p><strong>Atendimento:</strong> 24 HORAS (DOMINGO A DOMINGO)</p>
+                    <p><strong>E-mail:</strong> contato@latimer.com.br</p>
+                    <p><strong>WhatsApp / Linha Direta:</strong> (37) 9 9844-2669</p>
+                </div>
+
+                <div class="cv-section">
+                    <h2>Helder Diniz Silva</h2>
+                    <p style="color: #8b949e; margin-bottom: 1rem;">Engenheiro Eletricista e de Telecomunicações | CREA-MG 86351-D</p>
+                    <p>Fundador e CEO da LATIMER. Atuação em projetos de grande porte em infraestrutura técnica, sistemas de energia fotovoltaica, fundações especiais, telecomunicações e inteligência artificial aplicada.</p>
+                </div>
+
+                <div class="cv-section">
+                    <h3>Formação e Credenciais</h3>
+                    <ul>
+                        <li>Graduação em Engenharia — Pontifícia Universidade Católica de Minas Gerais (PUC-MG).</li>
+                        <li>Registro Profissional Ativo: CREA-MG 86351-D.</li>
+                        <li>Presidente da AEVESO (Associação dos PROFISSIONAIS DO SISTEMA MUTUA.CREA.CONFEA - SEDE OLIVEIRA.MG).</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        © LATIMER GROUP • Helder Diniz Silva (CREA-MG 86351-D) • Todos os direitos reservados.
+    </footer>
+
+    <script>
+        function toggleCV() {
+            const cvContainer = document.getElementById('cvContainer');
+            const ceoSection = document.getElementById('ceo');
+            
+            cvContainer.classList.toggle('active');
+            
+            if (cvContainer.classList.contains('active')) {
+                ceoSection.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+    </script>
 
 </body>
 </html>
